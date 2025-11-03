@@ -81,8 +81,8 @@ This practical focuses on creating a user authentication system with the followi
 
 <!-- Add your screenshots here -->
 <div align="center">
-  <img src="img.png" alt="Login Screen" height="500" style="margin: 10px;">
-  <img src="img_1.png" alt="Registration Screen" height="500" style="margin: 10px;">
+<img width="290" height="632" alt="Login Screen" src="https://github.com/user-attachments/assets/4ee93383-bb62-4091-bcb6-51e8867e0775" />
+<img width="286" height="637" alt="Register Screen" src="https://github.com/user-attachments/assets/1b372266-c6a1-4cab-8510-779a425be900" />
 </div>
 ## Future Enhancements
 
@@ -103,8 +103,3 @@ This practical demonstrates:
 - Modern Android development practices
 - UI/UX design principles
 
----
-<b>LoginScreen: </b> <br>
-<img width="340" height="736" alt="image" src="https://github.com/user-attachments/assets/7c25a204-6af1-437b-9cb6-83c9c1b31e66" /><br>
-<b>RegisterScreen: </b><br>
-<img width="338" height="736" alt="image" src="https://github.com/user-attachments/assets/bc1c60db-9993-4f10-ad50-75e64ed76e0b" />
